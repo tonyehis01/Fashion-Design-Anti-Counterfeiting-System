@@ -52,7 +52,6 @@
         current-owner: principal
     }
 )
-
 ;; Store verification records
 (define-map verifications
     uint
