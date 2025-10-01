@@ -169,7 +169,6 @@
         (ok design-id)
     )
 )
-
 ;; Authorize a manufacturer for a design
 (define-public (authorize-manufacturer (design-id uint) (manufacturer principal) (timestamp uint))
     (let
