@@ -63,7 +63,6 @@
         notes: (string-ascii 256)
     }
 )
-
 ;; Track ownership history
 (define-map ownership-history
     { product-id: uint, sequence: uint }
