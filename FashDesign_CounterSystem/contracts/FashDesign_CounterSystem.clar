@@ -257,7 +257,6 @@
         (ok verification-id)
     )
 )
-
 ;; Transfer product ownership
 (define-public (transfer-product (product-id uint) (new-owner principal) (timestamp uint))
     (let
