@@ -289,7 +289,6 @@
         (ok true)
     )
 )
-
 ;; Deactivate a design (designer only)
 (define-public (deactivate-design (design-id uint))
     (let
