@@ -303,7 +303,6 @@
         (ok true)
     )
 )
-
 ;; Report counterfeit product
 (define-public (report-counterfeit (product-id uint) (timestamp uint))
     (let
