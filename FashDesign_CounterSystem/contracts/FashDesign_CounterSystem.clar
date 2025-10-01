@@ -99,7 +99,6 @@
 (define-read-only (get-product (product-id uint))
     (map-get? products product-id)
 )
-
 ;; Get verification record
 (define-read-only (get-verification (verification-id uint))
     (map-get? verifications verification-id)
