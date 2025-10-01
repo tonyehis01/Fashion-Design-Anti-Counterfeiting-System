@@ -122,7 +122,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new fashion design
 (define-public (register-design 
     (design-hash (buff 32))
