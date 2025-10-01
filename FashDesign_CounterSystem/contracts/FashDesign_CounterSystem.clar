@@ -185,7 +185,6 @@
         (ok true)
     )
 )
-
 ;; Revoke manufacturer authorization
 (define-public (revoke-manufacturer (design-id uint) (manufacturer principal))
     (let
