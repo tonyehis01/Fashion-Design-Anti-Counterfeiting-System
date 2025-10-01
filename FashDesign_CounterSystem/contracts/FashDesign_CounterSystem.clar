@@ -197,7 +197,6 @@
         (ok true)
     )
 )
-
 ;; Manufacture a product (mint)
 (define-public (manufacture-product
     (design-id uint)
